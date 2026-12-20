@@ -1,0 +1,688 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="CONNEXA - Tecnologia e acessórios para conectar você à inovação.">
+
+    <title>CONNEXA | Technology & Accessories</title>
+
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="header">
+
+        <div class="container header-content">
+
+            <a href="#inicio" class="logo">
+                CONN<span>EXA</span>
+                <small>TECHNOLOGY & ACCESSORIES</small>
+            </a>
+
+            <nav class="navigation">
+                <a href="#inicio">Início</a>
+                <a href="#categorias">Categorias</a>
+                <a href="#produtos">Produtos</a>
+                <a href="#sobre">Sobre nós</a>
+            </nav>
+
+            <a href="#carrinho" class="cart-button">
+                <span>Meu carrinho</span>
+                <span class="cart-count" id="quantidadeCarrinho">0</span>
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- APRESENTAÇÃO PRINCIPAL -->
+        <section class="hero" id="inicio">
+
+            <div class="container hero-content">
+
+                <div class="hero-text">
+
+                    <span class="eyebrow">
+                        TECNOLOGIA QUE CONECTA
+                    </span>
+
+                    <h1>
+                        O futuro está
+                        <span>mais perto.</span>
+                    </h1>
+
+                    <p>
+                        Descubra produtos tecnológicos e acessórios
+                        selecionados para transformar sua rotina.
+                    </p>
+
+                    <a href="#produtos" class="primary-button">
+                        Explorar produtos
+                    </a>
+
+                    <div class="hero-details">
+
+                        <div>
+                            <strong>100%</strong>
+                            <span>Experiência digital</span>
+                        </div>
+
+                        <div>
+                            <strong>+</strong>
+                            <span>Inovação em cada detalhe</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="hero-visual">
+
+                    <div class="hero-image">
+
+                        <img
+                            src="./imagens/capa-connexa.jpg"
+                            alt="Ambiente tecnológico com equipamentos e acessórios da CONNEXA"
+                        >
+
+                    </div>
+
+                    <div class="hero-label">
+
+                        <span>CONNEXA EXPERIENCE</span>
+
+                        <strong>
+                            Technology. Design. Future.
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BENEFÍCIOS -->
+        <section class="benefits">
+
+            <div class="container benefits-grid">
+
+                <article class="benefit-item">
+
+                    <span class="benefit-icon">01</span>
+
+                    <div>
+                        <h3>Produtos selecionados</h3>
+                        <p>Tecnologia para o seu dia a dia.</p>
+                    </div>
+
+                </article>
+
+
+                <article class="benefit-item">
+
+                    <span class="benefit-icon">02</span>
+
+                    <div>
+                        <h3>Compra simplificada</h3>
+                        <p>Uma experiência prática e intuitiva.</p>
+                    </div>
+
+                </article>
+
+
+                <article class="benefit-item">
+
+                    <span class="benefit-icon">03</span>
+
+                    <div>
+                        <h3>Inovação constante</h3>
+                        <p>Conectados às novas tendências.</p>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CATEGORIAS -->
+        <section class="categories section-space" id="categorias">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="eyebrow">EXPLORE A CONNEXA</span>
+                        <h2>Tecnologia para cada momento.</h2>
+                    </div>
+
+                    <p>
+                        Encontre os acessórios ideais para sua rotina.
+                    </p>
+
+                </div>
+
+
+                <div class="category-grid">
+
+                    <button
+                        class="category-card"
+                        data-categoria="Áudio"
+                        type="button"
+                    >
+                        <span>01 / ÁUDIO</span>
+                        <strong>Som sem limites.</strong>
+                        <small>Fones e dispositivos de áudio</small>
+                    </button>
+
+
+                    <button
+                        class="category-card"
+                        data-categoria="Acessórios"
+                        type="button"
+                    >
+                        <span>02 / ACESSÓRIOS</span>
+                        <strong>Detalhes que conectam.</strong>
+                        <small>Acessórios para o seu dia</small>
+                    </button>
+
+
+                    <button
+                        class="category-card"
+                        data-categoria="Smart"
+                        type="button"
+                    >
+                        <span>03 / SMART</span>
+                        <strong>Inteligência em movimento.</strong>
+                        <small>Dispositivos inteligentes</small>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PRODUTOS -->
+        <section class="products section-space" id="produtos">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="eyebrow">NOSSA SELEÇÃO</span>
+                        <h2>Encontre seu próximo favorito.</h2>
+                    </div>
+
+                    <p>
+                        Produtos que unem funcionalidade, estilo e tecnologia.
+                    </p>
+
+                </div>
+
+
+                <!-- BUSCA E ORDENAÇÃO -->
+                <div class="product-tools">
+
+                    <input
+                        type="search"
+                        id="campoBusca"
+                        placeholder="Buscar produto..."
+                        aria-label="Buscar produto"
+                    >
+
+                    <select
+                        id="ordenarProdutos"
+                        aria-label="Ordenar produtos"
+                    >
+                        <option value="padrao">Ordenar por</option>
+                        <option value="menor">Menor preço</option>
+                        <option value="maior">Maior preço</option>
+                        <option value="nome">Nome</option>
+                    </select>
+
+                </div>
+
+
+                <!-- FILTROS -->
+                <div class="filter-buttons">
+
+                    <button
+                        class="filter-button active"
+                        data-filtro="Todos"
+                        type="button"
+                    >
+                        Todos
+                    </button>
+
+                    <button
+                        class="filter-button"
+                        data-filtro="Áudio"
+                        type="button"
+                    >
+                        Áudio
+                    </button>
+
+                    <button
+                        class="filter-button"
+                        data-filtro="Acessórios"
+                        type="button"
+                    >
+                        Acessórios
+                    </button>
+
+                    <button
+                        class="filter-button"
+                        data-filtro="Smart"
+                        type="button"
+                    >
+                        Smart
+                    </button>
+
+                </div>
+
+
+                <!-- PRODUTOS INSERIDOS PELO JAVASCRIPT -->
+                <div class="product-grid" id="listaProdutos">
+                </div>
+
+
+                <p class="empty-message" id="mensagemVazia" hidden>
+                    Nenhum produto encontrado.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CARRINHO -->
+        <section class="cart-section section-space" id="carrinho">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="eyebrow">SUA SELEÇÃO</span>
+                        <h2>Seu carrinho.</h2>
+                    </div>
+
+                    <p>
+                        Revise seus produtos antes de continuar.
+                    </p>
+
+                </div>
+
+
+                <div class="cart-layout">
+
+                    <!-- ITENS DO CARRINHO -->
+                    <div class="cart-items" id="itensCarrinho">
+
+                        <p class="empty-cart">
+                            Seu carrinho está vazio.
+                        </p>
+
+                    </div>
+
+
+                    <!-- RESUMO DO PEDIDO -->
+                    <aside class="cart-summary">
+
+                        <span>RESUMO DO PEDIDO</span>
+
+                        <div class="summary-line">
+
+                            <span>Subtotal</span>
+
+                            <strong id="subtotalCarrinho">
+                                R$ 0,00
+                            </strong>
+
+                        </div>
+
+
+                        <div class="summary-line">
+
+                            <span>Entrega</span>
+
+                            <strong>A calcular</strong>
+
+                        </div>
+
+
+                        <div class="summary-total">
+
+                            <span>Total</span>
+
+                            <strong id="totalCarrinho">
+                                R$ 0,00
+                            </strong>
+
+                        </div>
+
+
+                        <a
+                            href="#finalizar"
+                            class="primary-button checkout-link"
+                        >
+                            Finalizar compra
+                        </a>
+
+                    </aside>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FINALIZAÇÃO DA COMPRA -->
+        <section class="checkout section-space" id="finalizar">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="eyebrow">QUASE LÁ</span>
+                        <h2>Finalize seu pedido.</h2>
+                    </div>
+
+                    <p>
+                        Informe seus dados para simular a entrega.
+                    </p>
+
+                </div>
+
+
+                <div class="checkout-layout">
+
+
+                    <!-- FORMULÁRIO DE ENTREGA -->
+                    <form id="formularioPedido" class="checkout-form">
+
+                        <h3>Dados de entrega</h3>
+
+
+                        <div class="form-group">
+
+                            <label for="nomeCliente">
+                                Nome completo
+                            </label>
+
+                            <input
+                                type="text"
+                                id="nomeCliente"
+                                name="nomeCliente"
+                                required
+                                placeholder="Digite seu nome"
+                            >
+
+                        </div>
+
+
+                        <!-- CEP -->
+                        <div class="form-row">
+
+                            <div class="form-group">
+
+                                <label for="cep">CEP</label>
+
+                                <input
+                                    type="text"
+                                    id="cep"
+                                    name="cep"
+                                    maxlength="9"
+                                    inputmode="numeric"
+                                    required
+                                    placeholder="00000-000"
+                                >
+
+                            </div>
+
+
+                            <button
+                                type="button"
+                                id="buscarCep"
+                                class="secondary-button"
+                            >
+                                Buscar CEP
+                            </button>
+
+                        </div>
+
+
+                        <p
+                            id="mensagemCep"
+                            class="form-feedback"
+                            aria-live="polite"
+                        ></p>
+
+
+                        <!-- LOGRADOURO -->
+                        <div class="form-group">
+
+                            <label for="logradouro">
+                                Logradouro
+                            </label>
+
+                            <input
+                                type="text"
+                                id="logradouro"
+                                name="logradouro"
+                                required
+                                placeholder="Rua ou avenida"
+                            >
+
+                        </div>
+
+
+                        <!-- BAIRRO -->
+                        <div class="form-group">
+
+                            <label for="bairro">
+                                Bairro
+                            </label>
+
+                            <input
+                                type="text"
+                                id="bairro"
+                                name="bairro"
+                                required
+                                placeholder="Seu bairro"
+                            >
+
+                        </div>
+
+
+                        <!-- CIDADE E ESTADO -->
+                        <div class="form-row">
+
+                            <div class="form-group">
+
+                                <label for="cidade">
+                                    Cidade
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="cidade"
+                                    name="cidade"
+                                    required
+                                    placeholder="Cidade"
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="uf">UF</label>
+
+                                <input
+                                    type="text"
+                                    id="uf"
+                                    name="uf"
+                                    maxlength="2"
+                                    required
+                                    placeholder="MG"
+                                >
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- NÚMERO -->
+                        <div class="form-group">
+
+                            <label for="numero">
+                                Número
+                            </label>
+
+                            <input
+                                type="text"
+                                id="numero"
+                                name="numero"
+                                required
+                                placeholder="Número do endereço"
+                            >
+
+                        </div>
+
+
+                        <button
+                            type="submit"
+                            class="primary-button confirm-button"
+                        >
+                            Confirmar pedido
+                        </button>
+
+                    </form>
+
+
+                    <!-- RESUMO DO CHECKOUT -->
+                    <aside class="order-preview">
+
+                        <span>CONNEXA CHECKOUT</span>
+
+                        <h3>
+                            Uma nova experiência começa aqui.
+                        </h3>
+
+                        <p>
+                            Confira os itens do seu carrinho e confirme
+                            seus dados para concluir o pedido.
+                        </p>
+
+
+                        <div class="order-total">
+
+                            <span>Total do pedido</span>
+
+                            <strong id="totalPedido">
+                                R$ 0,00
+                            </strong>
+
+                        </div>
+
+                    </aside>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SOBRE A MARCA -->
+        <section class="about section-space" id="sobre">
+
+            <div class="container about-content">
+
+                <div>
+
+                    <span class="eyebrow">SOBRE A CONNEXA</span>
+
+                    <h2>
+                        Mais do que produtos. Uma conexão com o futuro.
+                    </h2>
+
+                </div>
+
+
+                <p>
+                    A CONNEXA nasceu com a proposta de aproximar pessoas
+                    da tecnologia. Reunimos acessórios e dispositivos
+                    que combinam inovação, praticidade e design para
+                    acompanhar diferentes momentos da sua vida.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="#inicio" class="logo footer-logo">
+                CONN<span>EXA</span>
+                <small>TECHNOLOGY & ACCESSORIES</small>
+            </a>
+
+            <p>Conectando você à inovação.</p>
+
+            <span>
+                © 2026 CONNEXA. Todos os direitos reservados.
+            </span>
+
+        </div>
+
+    </footer>
+
+    <!-- AVISOS E MENSAGENS -->
+    <div
+        id="aviso"
+        class="toast"
+        role="status"
+        aria-live="polite"
+    ></div>
+
+</body>
+
+</html>
